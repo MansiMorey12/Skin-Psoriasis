@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+venv/
+
+# AI Models (IGNORE THESE)
+phase2_models/
+saved_models/
+*.h5
+*.pt
+*.pth
+
+# System
+.DS_Store
+Thumbs.db
+# Large assets
+*.png
+*.jpg
+*.jpeg
+*.mp4
+*.zip
+*.csv
+
+# Dashboards cache or uploads
+phase3_dashboard/uploads/
